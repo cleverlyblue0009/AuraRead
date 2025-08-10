@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pymupdf
+langdetect
+scikit-learn
+numpy
+requests
+gTTS
